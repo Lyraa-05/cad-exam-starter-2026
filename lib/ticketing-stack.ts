@@ -68,7 +68,7 @@ export class TicketingStack extends cdk.Stack {
       retryAttempts: 0,
       environment: {
         TABLE_NAME: eventsTable.tableName,
-        REGION: "eu-west-1",
+        REGION: "eu-north-1",
       },
     });
 
@@ -79,7 +79,7 @@ export class TicketingStack extends cdk.Stack {
       memorySize: 128,
       retryAttempts: 0,
       environment: {
-        REGION: "eu-west-1",
+        REGION: "eu-north-1",
       },
     });
 
@@ -89,7 +89,7 @@ export class TicketingStack extends cdk.Stack {
       timeout: cdk.Duration.seconds(15),
       memorySize: 128,
       environment: {
-        REGION: "eu-west-1",
+        REGION: "eu-north-1",
       },
     });
 
@@ -99,7 +99,7 @@ export class TicketingStack extends cdk.Stack {
       timeout: cdk.Duration.seconds(15),
       memorySize: 128,
       environment: {
-        REGION: "eu-west-1",
+        REGION: "eu-north-1",
       },
     });
 

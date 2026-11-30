@@ -55,7 +55,7 @@
     "@aws-cdk/aws-opensearchservice:enableOpensearchMultiAzWithStandby": true,
     "globals": {
       "accountNumber": "517039770760", 
-      "region": "eu-west-1",
+      "region": "eu-north-1",
       "appName": "Demo" 
     }
   }

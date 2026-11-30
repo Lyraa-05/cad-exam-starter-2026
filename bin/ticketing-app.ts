@@ -5,5 +5,5 @@ import { TicketingStack } from "../lib/ticketing-stack";
 
 const app = new cdk.App();
 new TicketingStack(app, "TicketingStack", {
-  env: { region: "eu-west-1" },
+  env: { region: "eu-north-1" },
 });
